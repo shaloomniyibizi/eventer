@@ -6,7 +6,7 @@ const ToastMessege = ({ title, description }: ToastMessegeProps) => {
   return (
     <div>
       <h3 className="font-semibold">{title}</h3>
-      <p>{description}</p>
+      <p>{description}.</p>
     </div>
   );
 };
